@@ -138,6 +138,27 @@ The report contains multiple analytical pages designed to explore different area
 7. **Product Details** – Detailed product-level analysis using drill-through functionality.
 8. **Product Tooltip** – Custom tooltip page to provide additional product information within report visuals.
 
+## Dashboard Preview
+
+### Home
+![Home](Global-Electronics-Retailer-Analysis/Dashboard-Screenshots/Home.png)
+
+### Executive Overview
+![Executive Overview](Global-Electronics-Retailer-Analysis/Dashboard-Screenshots/Executive_Overview.png)
+
+### Product Analytics
+![Product Analytics](Global-Electronics-Retailer-Analysis/Dashboard-Screenshots/Product_Analytics.png)
+
+### Customer Analytics
+![Customer Analytics](Global-Electronics-Retailer-Analysis/Dashboard-Screenshots/Customer_Analytics.png)
+
+### Store & Operations
+![Store & Operations](Global-Electronics-Retailer-Analysis/Dashboard-Screenshots/Store_Operations.png)
+
+### Business Insights
+![Business Insights](Global-Electronics-Retailer-Analysis/Dashboard-Screenshots/Business_Insights.png)
+
+
 ### Interactive Features
 
 - KPI cards
