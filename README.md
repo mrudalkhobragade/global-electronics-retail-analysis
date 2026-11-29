@@ -226,7 +226,6 @@ global-electronics-retail-analysis/
 │
 ├── SQL/
 │   ├── data_cleaning.sql
-│   ├── data_validation.sql
 │   └── data_analysis.sql
 │
 ├── PowerBI/
